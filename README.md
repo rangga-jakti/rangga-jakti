@@ -4,7 +4,7 @@
 ---
 
 <p align="center">
-  <b>Building things on the web. Breaking things in security.</b><br/>
+  <b>Building intelligent systems with Python..</b><br/>
 </p>
 
 <br/>
