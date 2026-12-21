@@ -8,9 +8,7 @@
   <img src="https://img.shields.io/badge/Based%20in-Indonesia-1e293b?style=flat-square" alt="Based in Indonesia" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Quiet+systems.+Clear+signals.;Logs+in.+Decisions+out.;Python+%7C+FastAPI+%7C+Security+%7C+AI" alt="Quiet systems. Clear signals." />
-</p>
+<p align="center"><code>quiet systems · clear signals · logs in, decisions out</code></p>
 
 # Mirangga Jakti
 
