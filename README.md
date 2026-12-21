@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:164e63&height=190&section=header&text=Mirangga%20Jakti&fontSize=44&fontColor=e2e8f0&fontAlignY=38&animation=fadeIn&desc=Python%20backend%20engineer%20%7C%20Security%20and%20AI%20systems&descAlignY=60&descSize=16&descColor=94a3b8" alt="Mirangga Jakti, Python backend engineer" />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mirangga-jakti-8b0a69334/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/mirangga-jakti/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://mirangga-jakti.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0f172a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Open%20to%20remote-Yes-14532d?style=flat-square" alt="Open to remote roles" />
   <img src="https://img.shields.io/badge/Based%20in-Indonesia-1e293b?style=flat-square" alt="Based in Indonesia" />
@@ -75,7 +75,7 @@ flowchart LR
 
 ## Contact
 
-- LinkedIn: [linkedin.com/in/mirangga-jakti-8b0a69334](https://www.linkedin.com/in/mirangga-jakti-8b0a69334/)
+- LinkedIn: [linkedin.com/in/mirangga-jakti](https://www.linkedin.com/in/mirangga-jakti/)
 - Portfolio: [mirangga-jakti.vercel.app](https://mirangga-jakti.vercel.app/)
 - GitHub: [github.com/rangga-jakti](https://github.com/rangga-jakti)
 
