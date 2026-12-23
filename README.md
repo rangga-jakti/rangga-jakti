@@ -22,7 +22,7 @@ IT Staff and VR Data Collector at LPK Asia Budaya Center since Apr 2026.
 
 ## Open source
 
-Three merged PRs: two in [agentest](https://github.com/srpadmanabhuni/agentest/pull/918) (a BeeAI Framework adapter example and a [T5-004 fix](https://github.com/srpadmanabhuni/agentest/pull/933)) and one in [nats.py](https://github.com/nats-io/nats.py/pull/1168) (bucket TTL conversion fix).
+Four merged PRs: two in [agentest](https://github.com/srpadmanabhuni/agentest/pull/918) (a BeeAI Framework adapter example and a [T5-004 fix](https://github.com/srpadmanabhuni/agentest/pull/933)), one in [nats.py](https://github.com/nats-io/nats.py/pull/1168) (bucket TTL conversion fix), and one in [folium](https://github.com/python-visualization/folium/pull/2421) (GeoJson tooltip and popup HTML escaping fix).
 
 ## Stack
 
