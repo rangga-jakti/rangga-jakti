@@ -4,7 +4,7 @@ Python backend engineer from Indonesia. I build backend APIs, automation tools, 
 
 ## Work
 
-IT Staff and VR Data Collector at PT Canada Capital College since Apr 2026.
+IT Staff and VR Data Collector at LPK Asia Budaya Center since Apr 2026.
 
 - Production and QC dashboards; HRIS attendance administration
 - Pico VR ETL monitoring; Flask inventory system with MySQL and PostgreSQL
